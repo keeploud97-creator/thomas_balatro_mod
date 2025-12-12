@@ -1,0 +1,10 @@
+{
+    "name": "Thomas Ultra Full Mod",
+    "id": "thomas_ultra_full_mod",
+    "version": "3.0",
+    "description": "Mod completo com p\u00e1gina 11 e carta Thomas",
+    "collection_page": 11,
+    "cards": [
+        "thomas"
+    ]
+}
